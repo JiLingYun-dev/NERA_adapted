@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NERA China</string>
+    <string name="notification_channel_vpn">防护状态</string>
+    <string name="notification_channel_vpn_desc">显示 NERA 正在保护你的手机。</string>
+    <string name="notification_channel_quiet">静默后台状态</string>
+    <string name="notification_channel_quiet_desc">后台模式使用的极简静默状态通知。你可以在此关闭它，以完全隐藏通知。</string>
+    <string name="notification_channel_updates">拦截名单更新</string>
+    <string name="notification_channel_updates_desc">在广告拦截名单刷新时通知你。</string>
+    <string name="notification_title_active">NERA 正在保护你的手机</string>
+    <string name="notification_title_paused">NERA 已暂停</string>
+    <string name="notification_title_error">NERA 需要处理</string>
+    <string name="notification_title_quiet">NERA 正在静默运行</string>
+    <string name="notification_action_open">打开</string>
+    <string name="notification_action_pause">暂停</string>
+    <string name="notification_action_resume">继续</string>
+    <string name="notification_action_stop">关闭</string>
+    <string name="skipper_youtube_label">NERA 广告跳过（YouTube）</string>
+    <string name="skipper_youtube_description">在 YouTube 广告播放时点击“跳过”并静音。仅查看 YouTube 和 YouTube Music 应用，所有内容都不会保存或发送。</string>
+    <string name="skipper_music_label">NERA 广告静音（Spotify）</string>
+</resources>
